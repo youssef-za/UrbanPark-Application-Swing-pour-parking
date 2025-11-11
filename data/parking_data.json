@@ -1,0 +1,28 @@
+{
+  "voitures": [
+    {
+      "plaque": "8088",
+      "marque": "ford",
+      "modele": "fiesta",
+      "heureEntree": "2025-11-11 02:15:23"
+    },
+    {
+      "plaque": "2458",
+      "marque": "clio",
+      "modele": "5",
+      "heureEntree": "2025-11-11 02:15:40"
+    },
+    {
+      "plaque": "01010",
+      "marque": "Pugeot",
+      "modele": "208",
+      "heureEntree": "2025-11-11 02:16:08"
+    },
+    {
+      "plaque": "7845",
+      "marque": "Porch",
+      "modele": "cayan",
+      "heureEntree": "2025-11-11 02:16:29"
+    }
+  ]
+}
